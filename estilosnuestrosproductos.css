@@ -1,0 +1,406 @@
+@font-face{
+    font-family:'Tempting';
+    src:url('fuentes/tempting/Tempting - PERSONAL USE ONLY.ttf');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face{
+    font-family:'PoppinsLight';
+    src:url('fuentes/poppins/Poppins-Light.ttf');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face{
+    font-family:'PoppinsBold';
+    src:url('fuentes/poppins/Poppins-Bold.ttf');
+    font-weight: 700;
+    font-style: normal;
+}
+
+.html,
+body{
+    margin:0;
+    padding:0;
+    width:100%;
+    overflow-x:hidden;
+    background:#2D1910;
+}
+
+body{
+    margin:0;
+    background:#2D1910;
+    font-family:'PoppinsLight', sans-serif;
+}
+
+/* MENÚ */
+
+nav{
+    background:#2D1910;
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:10px;
+}
+
+nav a{
+    color:#D4CABE;
+    text-decoration:none;
+    font-size:14px;
+    font-family:'PoppinsBold';
+}
+
+.logo{
+    width:90px;
+    height:auto;
+}
+
+/* BANNER */
+
+.header img{
+    width:100%;
+    display:block;
+}
+
+/* TITULO PRODUCTOS */
+
+.titulo{
+    background:#D4CABE;
+    text-align:center;
+    padding:30px;
+}
+
+.titulo h1{
+    font-family:'Tempting';
+    font-size:80px;
+    margin:0;
+    color:#2D1910;
+}
+
+/* AVISO */
+
+.aviso{
+    width:85%;
+    margin: 20px auto;
+    background:#806248;
+    color:#D4CABE;
+    padding: 20px;
+    border-radius:25px;
+    font-family:'PoppinsLight';
+}
+
+.zona-productos{
+    background:#2D1910;
+    width:100%;
+    padding-top: 15px;
+}
+
+/* PRODUCTOS */
+
+main{
+    width:85%;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+
+    background:#50311D;
+    border-radius:35px;
+
+    padding:30px;
+}
+
+ .slider{
+    width:100%;
+    height:550px;
+    overflow:hidden;
+    background:#D4CABE;
+}
+
+.slides{
+    display:flex;
+    width:max-content;
+    animation:carrusel 25s linear infinite;
+}
+
+.slides img{
+    width:600px;      /* tamaño real del banner */
+    height:550px;
+
+    object-fit:contain;
+
+    flex-shrink:0;
+
+    background:#D4CABE;
+}
+ @keyframes carrusel{
+    from{
+        transform:translateX(0);
+    }
+
+    to{
+        transform:translateX(-50%);
+    }
+}
+
+.producto{
+    background:#806248;
+    border-radius:30px;
+    text-align:center;
+    padding:20px;
+    border:2px solid #D4CABE;
+}
+
+/* TÍTULO DEL PRODUCTO */
+.producto h2{
+    color:#D4CABE;
+    font-family:'PoppinsBold';
+}
+
+/* IMAGEN PRODUCTO */
+.producto img{
+    width:200px;
+    background:#D4CABE;
+    border-radius:8px;
+}
+
+/* RECTÁNGULO DEL NOMBRE */
+
+.titulo-producto{
+    width:85%;
+    height:40px;
+
+    background:#A5907B;
+
+    border-radius:18px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    margin:0 auto 20px auto;
+
+    color:#2D1910;
+
+    font-family:'PoppinsBold';
+    font-size:18px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#2D1910;
+    color:#D4CABE;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:40px;
+
+    font-family:'PoppinsLight';
+}
+
+/* REDES */
+
+.redes-sociales{
+    float:right;
+    width:40%;
+    text-align:right;
+}
+
+.redes-sociales a{
+    display:inline-block;
+    margin-left:12px;
+}
+
+.redes-sociales img{
+    width:32px;
+    height:32px;
+}
+
+/* SECCIONES LEGALES */
+
+.legales-titulo{
+    float:left;
+    width:25%;
+    padding-top:8px;
+    font-family:'PoppinsBold';
+}
+
+.legales-links{
+    float:left;
+    width:35%;
+    line-height:1.8;
+    font-family:'PoppinsLight';
+}
+
+.legales-links a{
+    color:#D4CABE;
+    text-decoration:none;
+}
+
+/* COMPUTADORA GRANDE */
+
+@media screen and (min-width:1200px){
+
+    .titulo h1{
+        font-size:90px;
+    }
+
+    main{
+        width:85%;
+        max-width:1400px;
+    }
+
+    .slides img{
+        width:700px;
+        height:600px;
+    }
+
+    .producto img{
+        width:250px;
+    }
+}
+
+/* TABLET */
+
+@media screen and (max-width:992px){
+
+    nav{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:15px;
+    }
+
+    .titulo h1{
+        font-size:60px;
+    }
+
+    main{
+        width:100%;
+        grid-template-columns:1fr;
+        padding: 20px;
+    }
+
+    .slider{
+        height:400px;
+    }
+
+    .slides img{
+        width:350px;
+        height:400px;
+    }
+
+    footer{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .legales-titulo,
+    .legales-links,
+    .redes-sociales{
+        width:100%;
+        float:none;
+        text-align:center;
+        margin-bottom:15px;
+    }
+}
+
+/* CELULAR */
+
+@media screen and (max-width:576px){
+
+    .logo{
+        width:70px;
+    }
+
+    nav{
+        flex-direction:column;
+    }
+
+    nav a{
+        font-size:12px;
+    }
+
+    .titulo{
+        padding:15px;
+    }
+
+    .titulo h1{
+        font-size:40px;
+    }
+
+    .aviso{
+        width:95%;
+        font-size:14px;
+    }
+
+    main{
+        width:100%;
+        grid-template-columns:1fr;
+        gap:20px;
+        padding: 10px;
+    }
+
+    .producto{
+        padding:15px;
+    }
+
+    .producto img{
+        width:150px;
+    }
+
+    .titulo-producto{
+        width:95%;
+        font-size:16px;
+    }
+
+    .slider{
+        height:300px;
+    }
+
+    .slides img{
+        width:250px;
+        height:300px;
+    }
+
+    footer{
+        padding:20px;
+    }
+
+    .redes-sociales img{
+        width:28px;
+        height:28px;
+    }
+}
+
+.navbar{
+    background:#2D1910 !important;
+}
+
+.nav-link{
+    color:#D4CABE !important;
+}
+
+.nav-link:hover{
+    color:#A5907B !important;
+}
+.navbar-toggler{
+    border:2px solid #D4CABE;
+    background:transparent;
+}
+
+.navbar-toggler:focus{
+    box-shadow:none;
+}
+
+.navbar-toggler{
+    border:2px solid #D4CABE;
+}
+
+.navbar-toggler-icon{
+    filter: brightness(0) saturate(100%) invert(88%) sepia(8%) saturate(394%) hue-rotate(346deg) brightness(91%) contrast(86%);
+}
